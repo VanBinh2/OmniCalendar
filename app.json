@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "OmniCalendar",
+    "slug": "omni-calendar",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.omnicalendar.mobile",
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.omnicalendar.mobile",
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-sqlite",
+      "@react-native-community/datetimepicker"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}

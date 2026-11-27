@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build
+dist/
+web-build/
+build/
+
+# Firebase
+.firebase/
+firebase-debug.log*
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Credentials
+*serviceAccount*.json
+*service-account*.json
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Backup
+public_backup/
+*.zip
+*.bak
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
